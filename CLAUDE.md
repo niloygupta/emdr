@@ -32,6 +32,7 @@ emdr/
 │   └── index.css        # Global styles
 ├── index.html           # HTML template
 ├── favicon.jpg          # Custom favicon
+├── netlify.toml         # Netlify deployment configuration
 ├── vite.config.js       # Vite configuration
 ├── package.json         # Dependencies and scripts
 ├── README.md            # User-facing documentation
@@ -113,10 +114,22 @@ npm run preview
 This tool is designed for use alongside professional therapy and should not replace professional mental health treatment. Always work with a trained EMDR therapist for processing traumatic memories.
 
 ## Hosting Options
-1. **Netlify** - Drag `dist` folder to netlify.com/drop
-2. **Vercel** - Run `vercel --prod`
-3. **GitHub Pages** - Use gh-pages package
-4. **Any web server** - Upload `dist` folder contents
+
+### Netlify (Recommended)
+The project includes `netlify.toml` with optimized configuration:
+- **SPA Redirect**: All routes redirect to index.html (status 200)
+- **Security Headers**: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection, Referrer-Policy
+- **Asset Caching**: 1-year cache for immutable assets, 1-week for favicon
+- **Build Settings**: Automatic build from `dist` folder
+
+Deploy via:
+1. Git-based deployment (recommended) - connects to repository
+2. Manual deployment - drag `dist` folder to netlify.com/drop
+
+### Other Platforms
+1. **Vercel** - Run `vercel --prod`
+2. **GitHub Pages** - Use gh-pages package
+3. **Any web server** - Upload `dist` folder contents
 
 ## Browser Compatibility
 - Modern browsers with Web Audio API support

@@ -111,10 +111,24 @@ Requires JavaScript enabled and Web Audio API support.
 ## Deployment
 
 ### Netlify
+
+The project includes a `netlify.toml` configuration file for seamless deployment.
+
+**Option 1: Git-based deployment (Recommended)**
+1. Push your code to GitHub/GitLab/Bitbucket
+2. Connect your repository to Netlify
+3. Netlify will automatically use the settings from `netlify.toml`
+
+**Option 2: Manual deployment**
 ```bash
 npm run build
 # Drag the dist/ folder to netlify.com/drop
 ```
+
+The `netlify.toml` file includes:
+- Automatic SPA redirect handling
+- Security headers
+- Optimized caching for static assets
 
 ### Vercel
 ```bash
@@ -144,6 +158,7 @@ emdr/
 │   └── index.css        # Global styles
 ├── index.html           # HTML template
 ├── favicon.jpg          # Custom favicon
+├── netlify.toml         # Netlify deployment configuration
 ├── vite.config.js       # Vite configuration
 ├── package.json         # Dependencies and scripts
 ├── CLAUDE.md           # Development documentation
