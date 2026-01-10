@@ -2,6 +2,8 @@
 
 A simple, web-based Eye Movement Desensitization and Reprocessing (EMDR) therapy application built with React and Vite. This tool helps facilitate EMDR sessions with customizable speed, session timers, and educational content about the therapy technique.
 
+🌐 **Live:** [https://ptsdemdrtherapy.com/](https://ptsdemdrtherapy.com/)
+
 ## Features
 
 ### Core Functionality

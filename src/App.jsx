@@ -215,6 +215,22 @@ function App() {
               Always work with a trained EMDR therapist for processing traumatic memories.
             </p>
           </section>
+
+          <section>
+            <h3>Feedback & Support</h3>
+            <p>
+              We welcome your feedback, suggestions, and questions about this tool.
+              Whether you've found a bug, have ideas for improvement, or want to share
+              your experience, please don't hesitate to reach out.
+            </p>
+            <p>
+              <strong>Contact:</strong>{' '}
+              <a href="mailto:niloygupta@gmail.com" className="feedback-email">
+                niloygupta@gmail.com
+              </a>
+            </p>
+          </section>
+
         </div>
       </div>
 

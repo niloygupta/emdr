@@ -333,6 +333,18 @@
   color: #856404;
 }
 
+.help-pane-content .feedback-email {
+  color: #007AFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.help-pane-content .feedback-email:hover {
+  color: #0056CC;
+  text-decoration: underline;
+}
+
 @media (max-width: 768px) {
   .help-pane {
     width: 100%;
